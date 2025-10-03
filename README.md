@@ -23,15 +23,6 @@ const char* WIFI_PASSWORD = "jouw_wifi_wachtwoord";
 #endif
 ```
 
-
-#ifndef SECRETS_H
-#define SECRETS_H
-
-const char* WIFI_SSID = "VUL_IN";
-const char* WIFI_PASSWORD = "VUL_IN";
-
-#endif
-
 ## Gebruik
 
 1. Voeg je WiFi-gegevens toe aan `secrets.h`.
